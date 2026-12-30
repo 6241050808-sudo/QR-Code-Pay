@@ -1,0 +1,6 @@
+{
+  "name": "น้ำปั่น POS",
+  "description": "ระบบ POS ร้านน้ำปั่น คิดเงินอัตโนมัติพร้อมสร้าง Thai PromptPay QR Code มาตรฐาน EMVCo ระบุยอดเงินได้ทุกครั้ง",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,24 @@
-<div align="center">
+# น้ำปั่น POS (Smoothie POS + Thai PromptPay QR)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+แอป POS ร้านน้ำปั่นแบบออฟไลน์สำหรับมือถือและแท็บเล็ต Android พร้อมสร้าง **Thai PromptPay QR Code (มาตรฐาน EMVCo + CRC16-CCITT)** แบบระบุยอดเงินได้ทุกครั้ง
 
-  <h1>Built with AI Studio</h2>
+## ฟีเจอร์หลัก
+- **ตั้งค่าร้านค้า & พร้อมเพย์**: บันทึกชื่อร้าน และเลขพร้อมเพย์ (เบอร์มือถือ 10 หลัก / บัตรประชาชน 13 หลัก / e-Wallet 15 หลัก) ลงในเครื่องอัตโนมัติ
+- **เมนูน้ำปั่นยอดฮิต 8 เมนู**: แตะเพื่อเพิ่มลงตะกร้า และ **กดค้างที่การ์ดเมนู** เพื่อแก้ไขชื่อ รูปภาพ (เลือกจากคลังรูป) ไอคอน สี และราคาแก้วเล็ก/ใหญ่
+- **แก้ไขหัวข้อท็อปปิ้งได้**: **กดค้างที่ปุ่ม** `ปกติ` / `+5฿ ท็อปปิ้ง` / `+10฿ พิเศษ` เพื่อเปลี่ยนชื่อหัวข้อได้ทันที (หรือแก้ในหน้าตั้งค่า)
+- **คิดเงิน & ตะกร้าอัตโนมัติ**: ปรับจำนวน + / - ลบรายการ กรอกยอดเงินเพิ่มเติม และปุ่มล้างรายการ (กดเลิกทำได้)
+- **PromptPay QR Code คมชัด**: ปรับความสว่างหน้าจออัตโนมัติเมื่อเปิดหน้าสแกน พร้อมสรุปยอดและรายการสั่งซื้อ และบันทึกยอดขายรายวัน
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## วิธีรับไฟล์ APK จาก GitHub
+1. Push โปรเจกต์นี้ขึ้น GitHub (GitHub Actions จะทำงานอัตโนมัติ)
+2. เข้าแท็บ **Actions** → เลือกรอบรัน **Build Android APK** ล่าสุด
+3. เลื่อนลงไปที่หัวข้อ **Artifacts** แล้วดาวน์โหลด **`SmoothiePOS-debug-apk`**
+4. แตกไฟล์ zip เพื่อติดตั้ง **`SmoothiePOS-debug.apk`** บนมือถือหรือแท็บเล็ต Android
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+> หรือติดแท็กเวอร์ชัน เช่น `git tag v1.0.0 && git push origin v1.0.0` เพื่อให้ GitHub สร้าง Release พร้อมแนบไฟล์ APK ให้ดาวน์โหลดได้โดยตรง
 
-</div>
+## สร้าง APK ในเครื่อง (Local)
+```bash
+./gradlew :app:testDebugUnitTest :app:assembleDebug
+```
+ไฟล์ APK จะอยู่ที่ `app/build/outputs/apk/debug/app-debug.apk`

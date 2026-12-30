@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">น้ำปั่น POS</string>
+    <string name="default_store_name">ร้านน้ำปั่นสดชื่น</string>
+    <string name="cd_settings">ตั้งค่าร้านค้าและเมนู</string>
+    <string name="cd_clear_order">ล้างรายการ</string>
+    <string name="cd_cart">เปิดตะกร้าสินค้า</string>
+    <string name="cd_close">ปิด</string>
+    <string name="cd_add_one">เพิ่มจำนวน</string>
+    <string name="cd_remove_one">ลดจำนวน</string>
+    <string name="cd_delete_item">ลบรายการ</string>
+    <string name="cd_edit_item">แก้ไขเมนู</string>
+    <string name="cd_hero_banner">ภาพประกอบผลไม้ปั่นสดชื่น</string>
+    <string name="cd_empty_cart">ยังไม่มีรายการในตะกร้า</string>
+    <string name="cd_qr_code">รหัส QR พร้อมเพย์สำหรับสแกนชำระเงิน</string>
+    <string name="cd_sales_summary">สรุปยอดขายวันนี้</string>
+    <string name="btn_generate_qr">สร้าง QR ชำระเงิน</string>
+    <string name="btn_clear_order">ล้างรายการ</string>
+    <string name="btn_new_order">รับเงินแล้ว / ออเดอร์ใหม่</string>
+    <string name="btn_save">บันทึก</string>
+    <string name="btn_cancel">ยกเลิก</string>
+    <string name="btn_add_menu">เพิ่มเมนูใหม่</string>
+    <string name="btn_reset_menu">คืนค่าเมนูเริ่มต้น</string>
+    <string name="label_size_small">แก้วเล็ก</string>
+    <string name="label_size_large">แก้วใหญ่</string>
+    <string name="label_topping">เพิ่มท็อปปิ้ง</string>
+    <string name="label_extra_amount">ยอดเงินเพิ่มเติม / ขายอย่างอื่น</string>
+    <string name="label_total">ยอดสุทธิ</string>
+    <string name="msg_promptpay_not_set">กรุณาตั้งค่าเลขพร้อมเพย์ก่อนสร้าง QR</string>
+    <string name="msg_empty_order">กรุณาเลือกเมนูหรือกรอกยอดเงินก่อน</string>
+</resources>
